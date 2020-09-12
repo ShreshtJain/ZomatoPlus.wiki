@@ -1,1 +1,2 @@
 ![](https://github.com/ShreshtJain/ZomatoPlus/blob/557f811a3cde00da5d017d55339f5786b69028c5/final_project_flow_chart.jpg)
+This is the Initial Flow Chart of the project which can be later changed as per new releases and new features being added to the application.
